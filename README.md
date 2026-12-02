@@ -4,11 +4,13 @@
 
 ![FileCompareX](FileCompareX.png)
 
+https://dbgridy.com/filecomparex
+
 A single portable executable (`fcx.exe`, about 7 MB). No installer, no runtime to install.
 
 ## Download
 
-Get the latest `FileCompareX-<version>-win-x64.zip` from the [Releases](https://github.com/BrianMSon/FileCompareX/releases) page, unzip it anywhere and run `fcx.exe`.
+Get the latest `FileCompareX_v<version>.zip` from the [Releases](https://github.com/BrianMSon/FileCompareX/releases) page, unzip it anywhere and run `fcx.exe`.
 
 ## Key Features
 

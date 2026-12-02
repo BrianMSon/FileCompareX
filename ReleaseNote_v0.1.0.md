@@ -66,7 +66,7 @@ This is the first public release of **FileCompareX**, a fast and lightweight fil
 
 ## Installation
 
-1. Download `FileCompareX-0.1.0-win-x64.zip`
+1. Download `FileCompareX_v0.1.0.zip`
 2. Extract to your preferred location
 3. Run `fcx.exe`
 
